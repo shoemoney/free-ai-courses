@@ -1,6 +1,6 @@
 # Free AI Courses
 
-Free AI courses that give you a certificate or badge, and the ones that look free but have a catch.
+Free AI courses that give you a certificate or badge, and the ones that look free but have a catch. Also covers free SEO, GEO and AEO courses.
 
 Is a free AI certificate going to get you a job? Probably not. But it will show you exactly where the holes in your skills are. You think you know agents until a lab asks you to build one. You think you know RAG until the quiz asks why your retrieval is wrong. Find the holes, fill the holes, and you interview like someone who has done the work. So indirectly, yes, they help you get the job.
 
@@ -187,6 +187,40 @@ I have not completed these, so check the provider's page before you start.
 | Ultralytics Academy | [Ultralytics YOLO in Production](https://academy.ultralytics.com/courses/yolo-in-production) | Certificate on passing the final exam, free per the provider | About 5 hours. |
 | Elements of AI | [Introduction to AI](https://course.elementsofai.com/) | Free digital certificate after peer reviews | Needs at least 3 peer reviews on exercises 4, 15, 23, 24 and 25. |
 | Harvard CS50 | [CS50's Introduction to Artificial Intelligence with Python](https://cs50.harvard.edu/ai/) | Free certificate at 70% or more on each project | Needs a free edX account to submit projects. |
+
+## SEO, GEO and AEO courses with a certificate
+
+I have not completed these. They come from each provider's own page, checked on 2026-11-28.
+
+### The page says the course and the certificate are both free
+
+| Provider | Course | What you get | Good to know |
+|---|---|---|---|
+| Finseo Academy | [Free GEO & AEO Course](https://www.finseo.ai/geo-course) | Finseo Academy certificate | About an hour, 30 short lessons. You have to watch every lesson. It is run by a company that sells AI visibility software. |
+| AI SEO Course (Vishal Dave) | [AI SEO Course](https://aiseocourse.ai/) | Credential with a public registry at [aiseocourse.ai/certificates](https://aiseocourse.ai/certificates/) | 5 modules, 25 lessons and an exam. It is run by one instructor. |
+| MAIO AI | [GEO Associate and GEO Professional](https://www.maioai.com/certification) | Two certifications | No card. You join a waiting list first. |
+| Ahrefs | [Ahrefs Certification](https://ahrefs.com/certification) | Shareable certificate, valid for one year | A one hour, 67 question exam on using Ahrefs, so it certifies the tool more than SEO. A free Ahrefs account is enough. |
+
+### The provider says free, but I could not open the course page to confirm
+
+| Provider | Course | What the provider says |
+|---|---|---|
+| HubSpot Academy | [AEO Fundamentals Certification](https://academy.hubspot.com/courses/aeo-fundamentals-certification-en) | HubSpot's [landing page](https://offers.hubspot.com/academy-aeo-certifications) calls it one of two free AEO certifications. The second, Implementing AEO With HubSpot, is for people already using HubSpot's tools. |
+| FreeAcademy | [Generative Engine Optimization](https://freeacademy.ai/courses/geo-generative-engine-optimization) | Free, no sign-up to start, certificate after the final exam. |
+| Muck Rack | [Fundamentals of GEO](https://academy.muckrack.com/fundamentals-of-generative-engine-optimization-geo) | Certificate after the lessons, quizzes and exam. The price is not confirmed. |
+| Surfer | [Certifications](https://surfer.ai/certificate/) | Two of its three certifications are free, including AI Search Optimization. |
+
+### The catches
+
+| Provider | Course | The catch |
+|---|---|---|
+| Semrush Academy | [AI search courses](https://www.semrush.com/academy/courses/ai-search/) and [SEO courses](https://www.semrush.com/academy/courses/seo/) | The courses are free. The pages do not say what the certificate costs. Semrush moves its academy on 16 December 2026, so finish and download certificates by 15 December or your progress resets. |
+| Surfer | [AI Search Optimization Masterclass](https://surfer.ai/academy/ai-search-optimization-masterclass/) | The course is free. The page lists a certificate and badge without saying whether they are. |
+| SE Ranking | [AI Search toolkit course](https://seranking.com/academy/seranking-ai-search-toolkit.html) | The certificate is free, but the academy is only open while you pay for SE Ranking. |
+| Coursera | [Generative Engine Optimization Specialization](https://www.coursera.org/specializations/generative-engine-optimization-geo) | Free to enroll. The page does not say the certificate is free. |
+| Yoast Academy | [SEO for beginners](https://yoast.com/academy/free-seo-training-seo-for-beginners/) | Titled as free with a certificate. I could not read the cost lines on the page. |
+| Simplilearn | [Introduction to SEO](https://www.simplilearn.com/skillup-free-online-courses/seo) | Free to enroll. The page does not say the completion certificate is free. |
+| Moz Academy | [SEO Essentials Certification](https://academy.moz.com/path/seo-essentials-moz-certification) | $595. |
 
 ## Keeping this current
 
