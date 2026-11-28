@@ -13,7 +13,7 @@ My own verified certificates are at https://shoemoney.com/#certificates
 3. Write down every question you got wrong. That list is your study plan.
 4. Put the verified links somewhere a hiring manager can click.
 
-## ✅ Free end to end, and I have the certificate to prove it
+## Free end to end, and I have the certificate to prove it
 
 | Platform | What you learn | What you get | Good to know |
 |---|---|---|---|
@@ -34,9 +34,9 @@ My own verified certificates are at https://shoemoney.com/#certificates
 | [BlueDot Impact](https://bluedot.org) | The Future of AI | Public certificate | The self-paced intro starts right away. The cohort courses need an application by a set date. |
 | [Elastic](https://learn.elastic.co) | Custom agents with Elastic Agent Builder for conversational search, RAG Foundation, Machine Learning for anomaly detection, Data Streams, Troubleshooting | Certificate PDFs with no public verify link | Some hosted labs stalled during setup on my attempts. |
 
-## 🧠 What stuck with me
+## What stuck with me
 
-A certificate tells you that you finished. These are the things I still remember.
+These are the things I still remember from specific courses.
 
 **Evaluate a Model using Different Selection Strategies with IBM Granite** (IBM SkillsBuild)
 The lab's fixed sampler held only two indices, so the three-shot and five-shot conditions silently ran with fewer demonstrations than their labels claimed. I only caught it by counting the demonstrations in each real prompt. Zero-shot answers scored 0 because the model wrote prose or listed several labels, and that fails a strict title format even when the right label appears in the text.
@@ -74,9 +74,9 @@ Earlier runs on the 20-question GAIA subset scored 20% with a 4B model and 15% w
 **Building Agents in Neo4j Aura** (Neo4j)
 The agent I built in Aura ran on internal access, which is free. The editor lists external access for outside MCP clients at $0.35 an hour, so I left it off and never connected an outside client. Check the access tier before you wire a hosted agent to anything outside the platform.
 
-## ⚠️ The catches
+## The catches
 
-A lot of things marked free mean the course is free and the proof is not. The tables below show where the catch sits: the certificate, the sign-up, the exam, the assessment rules or the schedule.
+A lot of courses marked free charge for the proof, or put something else between you and it.
 
 ### Free course, paid certificate
 
@@ -173,9 +173,9 @@ These rules ban outside help, including AI tools, so plan to do them yourself.
 | [ARENA](https://arena.education/applications) | The bootcamps run on fixed dates after an application form, and no certificate is stated. | Yes, if you can attend |
 | [UC Berkeley RDI](https://agenticai-learning.org/f25) | The archived cohorts have closed, with fixed deadlines. | Only as reading now |
 
-## 📋 Listed as free by the provider, not tested by me
+## Listed as free by the provider, not tested by me
 
-I have not completed these, so check the provider's page before you start. Rows the catalog marks as unconfirmed are left out.
+I have not completed these, so check the provider's page before you start.
 
 | Provider | Course | Certificate | Notes |
 |---|---|---|---|
