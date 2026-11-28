@@ -196,9 +196,11 @@ I have not completed these. They come from each provider's own page, checked on 
 
 | Provider | Course | What you get | Good to know |
 |---|---|---|---|
-| Finseo Academy | [Free GEO & AEO Course](https://www.finseo.ai/geo-course) | Finseo Academy certificate | About an hour, 30 short lessons. You have to watch every lesson. It is run by a company that sells AI visibility software. |
+| seoClarity | [Enterprise AEO Certification](https://www.seoclarity.net/seoclarity-aeo-certification-signup) | Certificate, sent by email in weekly batches | 22 steps with 20 quizzes. I finished it and am waiting on the certificate. |
+| Finseo Academy | [Free GEO & AEO Course](https://www.finseo.ai/geo-course) | Finseo Academy certificate | About an hour, 30 short lessons. You have to watch every lesson. Sign-up asks for a phone number. It is run by a company that sells AI visibility software. |
 | AI SEO Course (Vishal Dave) | [AI SEO Course](https://aiseocourse.ai/) | Credential with a public registry at [aiseocourse.ai/certificates](https://aiseocourse.ai/certificates/) | 5 modules, 25 lessons and an exam. It is run by one instructor. |
 | MAIO AI | [GEO Associate and GEO Professional](https://www.maioai.com/certification) | Two certifications | No card. You join a waiting list first. |
+| GetCito | [Free GEO and AEO email courses](https://getcito.com/free-courses) | Not stated | Lessons arrive by email after you join. |
 | Ahrefs | [Ahrefs Certification](https://ahrefs.com/certification) | Shareable certificate, valid for one year | A one hour, 67 question exam on using Ahrefs, so it certifies the tool more than SEO. A free Ahrefs account is enough. |
 
 ### The provider says free, but I could not open the course page to confirm
@@ -208,7 +210,7 @@ I have not completed these. They come from each provider's own page, checked on 
 | HubSpot Academy | [AEO Fundamentals Certification](https://academy.hubspot.com/courses/aeo-fundamentals-certification-en) | HubSpot's [landing page](https://offers.hubspot.com/academy-aeo-certifications) calls it one of two free AEO certifications. The second, Implementing AEO With HubSpot, is for people already using HubSpot's tools. |
 | FreeAcademy | [Generative Engine Optimization](https://freeacademy.ai/courses/geo-generative-engine-optimization) | Free, no sign-up to start, certificate after the final exam. |
 | Muck Rack | [Fundamentals of GEO](https://academy.muckrack.com/fundamentals-of-generative-engine-optimization-geo) | Certificate after the lessons, quizzes and exam. The price is not confirmed. |
-| Surfer | [Certifications](https://surfer.ai/certificate/) | Two of its three certifications are free, including AI Search Optimization. |
+| Surfer | [Certifications](https://surfer.ai/certificate/) | Two of its three certifications are described as free. When I tried, sign-up for the free courses was switched off and the Expert one needed a subscription. |
 
 ### The catches
 
