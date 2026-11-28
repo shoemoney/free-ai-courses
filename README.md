@@ -255,9 +255,10 @@ I have not completed these. Most engineering vendors say the course is free and 
 | Astronomer Academy | [Airflow courses](https://academy.astronomer.io/) | The certification exam is $150 | The Airflow modules are free. |
 | Arduino | [Arduino Certification](https://www.arduino.cc/education/certification/) | Paid exam | 36 questions in 75 minutes. |
 | Confluent | [Kafka and Flink courses](https://developer.confluent.io/courses/) | None mentioned | Free courses. |
-| Siemens | [Xcelerator Academy](https://blogs.sw.siemens.com/academic/free-siemens-xcelerator-academy/) | Not stated | Free for students. The exams are remotely proctored. |
+| Siemens | [Xcelerator Academy](https://blogs.sw.siemens.com/academic/free-siemens-xcelerator-academy/) | Free badges exist, but the free checkout asks for a telephone number and a billing address | The exams are remotely proctored. |
 | SolidWorks | [Training](https://my.solidworks.com/training) | Free exams for subscription customers only | You need a paid subscription. |
 | Autodesk | Fusion Fundamentals | Certificate | Open to educators in the US and Canada only. |
+| FEMA | [Independent Study](https://training.fema.gov/is/) | Certificates | Enrolment requires a FEMA Student ID. |
 | NPTEL | [IIT and IISc courses](https://nptel.ac.in/courses) | Paid, optional proctored exam | Enrolling is free. |
 
 Ansys lists about 800 free courses, but the course launchers failed for me after sign-up, so I could not confirm the badges. Autodesk lists about 150 courses behind an image CAPTCHA at sign-up.
