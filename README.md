@@ -1,6 +1,6 @@
 # Free AI Courses
 
-Free AI courses that give you a certificate or badge, and the ones that look free but have a catch. Also covers free SEO, GEO and AEO courses.
+Free AI courses that give you a certificate or badge, and the ones that look free but have a catch. Also covers free SEO, GEO, AEO and programming courses.
 
 Is a free AI certificate going to get you a job? Probably not. But it will show you exactly where the holes in your skills are. You think you know agents until a lab asks you to build one. You think you know RAG until the quiz asks why your retrieval is wrong. Find the holes, fill the holes, and you interview like someone who has done the work. So indirectly, yes, they help you get the job.
 
@@ -221,6 +221,24 @@ I have not completed these. They come from each provider's own page, checked on 
 | Yoast Academy | [SEO for beginners](https://yoast.com/academy/free-seo-training-seo-for-beginners/) | Titled as free with a certificate. I could not read the cost lines on the page. |
 | Simplilearn | [Introduction to SEO](https://www.simplilearn.com/skillup-free-online-courses/seo) | Free to enroll. The page does not say the completion certificate is free. |
 | Moz Academy | [SEO Essentials Certification](https://academy.moz.com/path/seo-essentials-moz-certification) | $595. |
+
+## Programming courses with a certificate
+
+I have not completed these. The research is thinner than the AI list because many provider pages would not load, so each row says how sure it is.
+
+| Provider | Course or track | Certificate | Good to know |
+|---|---|---|---|
+| freeCodeCamp | [Responsive Web Design](https://www.freecodecamp.org/learn/2022/responsive-web-design/), [JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/), [Front End Development Libraries](https://www.freecodecamp.org/learn/front-end-development-libraries/), [Data Visualization](https://www.freecodecamp.org/learn/data-visualization/), [Relational Databases](https://www.freecodecamp.org/learn/relational-database/), [Back End Development and APIs](https://www.freecodecamp.org/learn/back-end-development-and-apis/), [Quality Assurance](https://www.freecodecamp.org/learn/quality-assurance/), [Scientific Computing with Python](https://www.freecodecamp.org/learn/scientific-computing-with-python/), [Data Analysis with Python](https://www.freecodecamp.org/learn/data-analysis-with-python/), [Information Security](https://www.freecodecamp.org/learn/information-security/) | Free | About 300 hours each, with five projects per certification. The honesty policy bans AI-written solutions, so these are yours to do. The free claim comes from freeCodeCamp's own article, which lists the 2022 tracks. |
+| Neo4j GraphAcademy | [Neo4j Certified Professional](https://graphacademy.neo4j.com/certifications/neo4j-certification) | Free, including retakes | An exam with 80 questions and an 80% pass mark. Read the exam rules on the page before you start. |
+| Simplilearn SkillUp | [Python for Beginners](https://www.simplilearn.com/learn-python-basics-free-course-skillup), [C Programming Basics](https://www.simplilearn.com/free-c-course-skillup), [Java Programming for Beginners](https://www.simplilearn.com/free-java-beginners-course-skillup) | Free, per the listing | Sign-up asked me for a phone number. |
+| Harvard CS50 on edX | [CS50x](https://www.edx.org/learn/computer-science/harvard-university-cs50-s-introduction-to-computer-science) | The edX verified certificate is paid | You need 70% on the assignments and the final project. |
+| Python Institute | [PCEP entry-level Python certification](https://pythoninstitute.org/pcep) | Paid exam voucher | The [Python Essentials 1](https://pythoninstitute.org/python-essentials-1) course that prepares you is the free part. |
+| Linux Foundation on edX | [Introduction to Linux (LFS101)](https://www.edx.org/learn/linux/the-linux-foundation-introduction-to-linux) | Paid on edX | Check the Linux Foundation's own free version first. |
+| GitHub | [GitHub Foundations](https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/) | Paid exam | Price was not on the page I read. |
+| Coursera | [Introduction to Front-End Development (Meta)](https://www.coursera.org/learn/introduction-to-front-end-development) | Not confirmed as free | Free to enroll. |
+| Codecademy | Free courses | Certificates are reported to be a Pro feature | Not confirmed on Codecademy's own page. |
+
+Not confirmed either way, because the provider's page would not load: [Kaggle Learn](https://www.kaggle.com/learn), [Cisco Networking Academy Python](https://www.netacad.com/learning-collections/python), [Saylor Academy](https://www.saylor.org/CourseCatalog), [MongoDB University skill badges](https://learn.mongodb.com/skills/), [Postman Academy](https://academy.postman.com/claim-your-badge-api-engineer-101), [GitLab University](https://university.gitlab.com/pages/certifications) and [Sololearn](https://www.sololearn.com/en/learn).
 
 ## Keeping this current
 
