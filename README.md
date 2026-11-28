@@ -251,7 +251,7 @@ I have not completed these. Most engineering vendors say the course is free and 
 | Provider | Course | Certificate | Good to know |
 |---|---|---|---|
 | PMI | [KICKOFF](https://www.pmi.org/kickoff) | Free badge | A short project management course from the Project Management Institute. |
-| Council for Six Sigma Certification | [Six Sigma White Belt](https://www.sixsigmacouncil.org/six-sigma-white-belt-certification/) | Free, the exam cost is $0 | You register to take the exam. |
+| Council for Six Sigma Certification | [Six Sigma White Belt](https://www.sixsigmacouncil.org/six-sigma-white-belt-certification/) | Free, the exam cost is $0 | Registration requires a phone number. |
 | Astronomer Academy | [Airflow courses](https://academy.astronomer.io/) | The certification exam is $150 | The Airflow modules are free. |
 | Arduino | [Arduino Certification](https://www.arduino.cc/education/certification/) | Paid exam | 36 questions in 75 minutes. |
 | Confluent | [Kafka and Flink courses](https://developer.confluent.io/courses/) | None mentioned | Free courses. |
@@ -260,7 +260,9 @@ I have not completed these. Most engineering vendors say the course is free and 
 | Autodesk | Fusion Fundamentals | Certificate | Open to educators in the US and Canada only. |
 | NPTEL | [IIT and IISc courses](https://nptel.ac.in/courses) | Paid, optional proctored exam | Enrolling is free. |
 
-Still unconfirmed: MATLAB Onramps, Ansys Innovation Courses, Cisco Networking Academy, Fortinet, dbt, Grafana, Datadog, HashiCorp, FEMA, OpenLearn and Great Learning.
+Ansys lists about 800 free courses, but the course launchers failed for me after sign-up, so I could not confirm the badges. Autodesk lists about 150 courses behind an image CAPTCHA at sign-up.
+
+Still unconfirmed: MATLAB Onramps, Cisco Networking Academy, Fortinet, dbt, Grafana, Datadog, HashiCorp, FEMA, OpenLearn and Great Learning.
 
 ## Keeping this current
 
