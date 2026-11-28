@@ -1,6 +1,6 @@
 # Free AI Courses
 
-Free AI courses that give you a certificate or badge, and the ones that look free but have a catch. Also covers free SEO, GEO, AEO and programming courses.
+Free AI courses that give you a certificate or badge, and the ones that look free but have a catch. Also covers free SEO, GEO, AEO, programming and engineering courses.
 
 Is a free AI certificate going to get you a job? Probably not. But it will show you exactly where the holes in your skills are. You think you know agents until a lab asks you to build one. You think you know RAG until the quiz asks why your retrieval is wrong. Find the holes, fill the holes, and you interview like someone who has done the work. So indirectly, yes, they help you get the job.
 
@@ -231,14 +231,36 @@ I have not completed these. The research is thinner than the AI list because man
 | freeCodeCamp | [Responsive Web Design](https://www.freecodecamp.org/learn/2022/responsive-web-design/), [JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/), [Front End Development Libraries](https://www.freecodecamp.org/learn/front-end-development-libraries/), [Data Visualization](https://www.freecodecamp.org/learn/data-visualization/), [Relational Databases](https://www.freecodecamp.org/learn/relational-database/), [Back End Development and APIs](https://www.freecodecamp.org/learn/back-end-development-and-apis/), [Quality Assurance](https://www.freecodecamp.org/learn/quality-assurance/), [Scientific Computing with Python](https://www.freecodecamp.org/learn/scientific-computing-with-python/), [Data Analysis with Python](https://www.freecodecamp.org/learn/data-analysis-with-python/), [Information Security](https://www.freecodecamp.org/learn/information-security/) | Free | About 300 hours each, with five projects per certification. The honesty policy bans AI-written solutions, so these are yours to do. The free claim comes from freeCodeCamp's own article, which lists the 2022 tracks. |
 | Neo4j GraphAcademy | [Neo4j Certified Professional](https://graphacademy.neo4j.com/certifications/neo4j-certification) | Free, including retakes | An exam with 80 questions and an 80% pass mark. Neo4j says every certification exam is online proctored, and its docs are allowed during the exam. Take it yourself. |
 | Simplilearn SkillUp | [Python for Beginners](https://www.simplilearn.com/learn-python-basics-free-course-skillup), [C Programming Basics](https://www.simplilearn.com/free-c-course-skillup), [Java Programming for Beginners](https://www.simplilearn.com/free-java-beginners-course-skillup) | Free, per the listing | Sign-up asked me for a phone number. |
-| Harvard CS50 on edX | [CS50x](https://www.edx.org/learn/computer-science/harvard-university-cs50-s-introduction-to-computer-science) | The edX verified certificate is paid | You need 70% on the assignments and the final project. |
+| Harvard CS50 | [CS50x](https://cs50.harvard.edu/x/certificate/) | Free CS50 Certificate from Harvard. The edX verified certificate is the paid one. | You need 70% on every problem set and the final project. It has an academic honesty policy, so do the work yourself. |
+| MongoDB University | [Skill Badges](https://learn.mongodb.com/skills) | Free badges, 37 skills | Each ends in a 10 question skill check that you take yourself. |
 | Python Institute | [PCEP entry-level Python certification](https://pythoninstitute.org/pcep) | Paid exam voucher | The [Python Essentials 1](https://pythoninstitute.org/python-essentials-1) course that prepares you is the free part. |
 | Linux Foundation on edX | [Introduction to Linux (LFS101)](https://www.edx.org/learn/linux/the-linux-foundation-introduction-to-linux) | Paid on edX | Check the Linux Foundation's own free version first. |
 | GitHub | [GitHub Foundations](https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/) | Paid exam | Price was not on the page I read. |
 | Coursera | [Introduction to Front-End Development (Meta)](https://www.coursera.org/learn/introduction-to-front-end-development) | Not confirmed as free | Free to enroll. |
-| Codecademy | Free courses | Certificates are reported to be a Pro feature | Not confirmed on Codecademy's own page. |
+| Codecademy | [Free plan](https://www.codecademy.com/pricing) | Certificates are not available on the free plan | The pricing page says so. |
+| Sololearn | [Free courses](https://www.sololearn.com/en/learn) | Shareable certificates need Pro or Max | The lessons are free. |
 
-Not confirmed either way, because the provider's page would not load: [Kaggle Learn](https://www.kaggle.com/learn), [Cisco Networking Academy Python](https://www.netacad.com/learning-collections/python), [Saylor Academy](https://www.saylor.org/CourseCatalog), [MongoDB University skill badges](https://learn.mongodb.com/skills/), [Postman Academy](https://academy.postman.com/claim-your-badge-api-engineer-101), [GitLab University](https://university.gitlab.com/pages/certifications) and [Sololearn](https://www.sololearn.com/en/learn).
+No certificate at all: [The Odin Project](https://www.theodinproject.com/) and [PortSwigger Web Security Academy](https://portswigger.net/web-security). Both are free and worth doing for the material.
+
+Not confirmed either way: [Kaggle Learn](https://www.kaggle.com/learn), [Cisco Networking Academy Python](https://www.netacad.com/learning-collections/python), [Saylor Academy](https://www.saylor.org/CourseCatalog), [Postman Academy](https://academy.postman.com/claim-your-badge-api-engineer-101) and [GitLab University](https://university.gitlab.com/pages/certifications).
+
+## Engineering courses with a certificate
+
+I have not completed these. Most engineering vendors say the course is free and do not say what the certificate costs, so this list is short on purpose.
+
+| Provider | Course | Certificate | Good to know |
+|---|---|---|---|
+| PMI | [KICKOFF](https://www.pmi.org/kickoff) | Free badge | A short project management course from the Project Management Institute. |
+| Council for Six Sigma Certification | [Six Sigma White Belt](https://www.sixsigmacouncil.org/six-sigma-white-belt-certification/) | Free, the exam cost is $0 | You register to take the exam. |
+| Astronomer Academy | [Airflow courses](https://academy.astronomer.io/) | The certification exam is $150 | The Airflow modules are free. |
+| Arduino | [Arduino Certification](https://www.arduino.cc/education/certification/) | Paid exam | 36 questions in 75 minutes. |
+| Confluent | [Kafka and Flink courses](https://developer.confluent.io/courses/) | None mentioned | Free courses. |
+| Siemens | [Xcelerator Academy](https://blogs.sw.siemens.com/academic/free-siemens-xcelerator-academy/) | Not stated | Free for students. The exams are remotely proctored. |
+| SolidWorks | [Training](https://my.solidworks.com/training) | Free exams for subscription customers only | You need a paid subscription. |
+| Autodesk | Fusion Fundamentals | Certificate | Open to educators in the US and Canada only. |
+| NPTEL | [IIT and IISc courses](https://nptel.ac.in/courses) | Paid, optional proctored exam | Enrolling is free. |
+
+Still unconfirmed: MATLAB Onramps, Ansys Innovation Courses, Cisco Networking Academy, Fortinet, dbt, Grafana, Datadog, HashiCorp, FEMA, OpenLearn and Great Learning.
 
 ## Keeping this current
 
