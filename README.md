@@ -242,7 +242,11 @@ I have not completed these. The research is thinner than the AI list because man
 
 No certificate at all: [The Odin Project](https://www.theodinproject.com/) and [PortSwigger Web Security Academy](https://portswigger.net/web-security). Both are free and worth doing for the material.
 
-Not confirmed either way: [Kaggle Learn](https://www.kaggle.com/learn), [Cisco Networking Academy Python](https://www.netacad.com/learning-collections/python), [Saylor Academy](https://www.saylor.org/CourseCatalog), [Postman Academy](https://academy.postman.com/claim-your-badge-api-engineer-101) and [GitLab University](https://university.gitlab.com/pages/certifications).
+Yours to do alone: [Saylor Academy](https://www.saylor.org/CourseCatalog) exams require your own individual work, [HackerRank](https://www.hackerrank.com/skills-verification) skill tests are for personal use under its terms, and [Cisco Networking Academy](https://www.netacad.com/learning-collections/python) accounts may only be used by the person who owns them.
+
+Great Learning charges for every certificate I checked.
+
+Not confirmed either way: [Kaggle Learn](https://www.kaggle.com/learn), [Postman Academy](https://academy.postman.com/claim-your-badge-api-engineer-101), [GitLab University](https://university.gitlab.com/pages/certifications) and [OpenLearn](https://www.open.edu/openlearn/).
 
 ## Engineering courses with a certificate
 
@@ -263,7 +267,7 @@ I have not completed these. Most engineering vendors say the course is free and 
 
 Ansys lists about 800 free courses, but the course launchers failed for me after sign-up, so I could not confirm the badges. Autodesk lists about 150 courses behind an image CAPTCHA at sign-up.
 
-Still unconfirmed: MATLAB Onramps, Cisco Networking Academy, Fortinet, dbt, Grafana, Datadog, HashiCorp, FEMA, OpenLearn and Great Learning.
+Still unconfirmed: MATLAB Onramps, Cisco Networking Academy, Fortinet, dbt, Grafana, Datadog and HashiCorp.
 
 ## Keeping this current
 
