@@ -33,6 +33,7 @@ My own verified certificates are at https://shoemoney.com/#certificates
 | [HP LIFE](https://www.life-global.org) | AI for Beginners, AI for Business Professionals, Critical Thinking in the AI Era, Strategic Planning in the AI Age | Public certificates | Beginner level. |
 | [BlueDot Impact](https://bluedot.org) | The Future of AI | Public certificate | The self-paced intro starts right away. The cohort courses need an application by a set date. |
 | [Elastic](https://learn.elastic.co) | Custom agents with Elastic Agent Builder for conversational search, RAG Foundation, Machine Learning for anomaly detection, Data Streams, Troubleshooting | Certificate PDFs with no public verify link | Some hosted labs stalled during setup on my attempts. |
+| [Linux Foundation](https://training.linuxfoundation.org/express-learning/secure-ai-ml-driven-software-development-lfel1012/) | Secure AI/ML-Driven Software Development (LFEL1012) | Credly badge with a public link | This is one short Express Learning course. Most Linux Foundation certifications are paid exams. |
 
 ## What stuck with me
 
